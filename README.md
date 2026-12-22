@@ -1,13 +1,5 @@
-# webrtc-streamer
+# WebRTC Streamer
 
-Go WebRTC screen/media streamer (scaffold).
+An empty scaffold for a proposed Go WebRTC screen streamer. Nothing runs yet.
 
-## Status
-Initial scaffold: `main.go` (entry point), `capture.go` (frame capture),
-`signaling.go` (SDP/ICE signaling), `static/` (browser client).
-Implementation in progress.
-
-## Run
-```bash
-go run .
-```
+All four source files are empty: [`main.go`](main.go), [`capture.go`](capture.go), [`signaling.go`](signaling.go), and [`static/index.html`](static/index.html). There is no Go entry point, screen capture, signaling, or browser client.
